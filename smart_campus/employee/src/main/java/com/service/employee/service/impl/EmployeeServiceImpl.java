@@ -10,6 +10,7 @@ import com.service.employee.exception.ResourceNotFoundException;
 import com.service.employee.mapper.EmployeeMapper;
 import com.service.employee.repository.EmployeeRepository;
 //import com.service.employee.service.APIClient;
+import com.service.employee.service.APIClient;
 import com.service.employee.service.EmployeeService;
 //import io.github.resilience4j.retry.annotation.Retry;
 import lombok.AllArgsConstructor;
@@ -33,8 +34,8 @@ public class EmployeeServiceImpl implements EmployeeService {
     private EmployeeRepository employeeRepository;
 
      //private RestTemplate restTemplate;
-    private WebClient webClient;
-//    private APIClient apiClient;
+    //private WebClient webClient;
+    private APIClient apiClient;
 
     @Override
     public EmployeeDto saveEmployee(EmployeeDto employeeDto) {
@@ -62,12 +63,12 @@ public class EmployeeServiceImpl implements EmployeeService {
 //                 DepartmentDto.class);
 //         DepartmentDto departmentDto = responseEntity.getBody();
 
-         DepartmentDto departmentDto = webClient.get()
-                 .uri("http://localhost:8080/api/departments/"+employee.getDepartmentCode())
-                 .retrieve()
-                 .bodyToMono(DepartmentDto.class)
-                 .block();
-
+//         DepartmentDto departmentDto = webClient.get()
+//                 .uri("http://localhost:8080/api/departments/"+employee.getDepartmentCode())
+//                 .retrieve()
+//                 .bodyToMono(DepartmentDto.class)
+//                 .block();
+         DepartmentDto departmentDto = apiClient.getDepartment(employee.getDepartmentCode());
          EmployeeDto employeeDto = new EmployeeDto(
                  employee.getId(),
                  employee.getFirstName(),

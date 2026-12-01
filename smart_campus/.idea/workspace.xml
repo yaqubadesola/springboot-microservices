@@ -5,6 +5,17 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7b5ac9cb-f7bb-495a-a62e-f6ae9d985e51" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/department/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/department/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/department/target/classes/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/department/target/classes/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/employee/src/main/java/com/service/employee/service/APIClient.java" beforeDir="false" afterPath="$PROJECT_DIR$/employee/src/main/java/com/service/employee/service/APIClient.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/employee/target/classes/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/employee/target/classes/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/service-registry/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/service-registry/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/service-registry/target/classes/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/service-registry/target/classes/application.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../springboot-microservices/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../springboot-microservices/.idea/compiler.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../springboot-microservices/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../springboot-microservices/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../springboot-microservices/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../springboot-microservices/.idea/modules.xml" afterDir="false" />
@@ -30,6 +41,9 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4
 }</component>
@@ -43,18 +57,22 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.ApiGatewayApplication.executor": "Run",
+    "Application.DepartmentApplication (1).executor": "Run",
     "Application.DepartmentApplication.executor": "Run",
     "Application.EmployeeApplication.executor": "Run",
     "Application.ServiceRegistryApplication.executor": "Run",
+    "Maven.department [package].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "smart__campus",
+    "git-widget-placeholder": "api-gateway",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "C:/Users/user/Documents/work_folder/springboot-microservices/smart_campus/employee/src/main/java/com/service/employee/service",
-    "settings.editor.selected.configurable": "project.propCompiler"
+    "settings.build.tools.auto.reload": "SELECTIVE",
+    "settings.editor.selected.configurable": "advanced.settings"
   }
 }]]></component>
   <component name="RecentsManager">
@@ -64,8 +82,21 @@
       <recent name="C:\Users\user\Documents\work_folder\springboot-microservices\smart_campus\department\src\main\java\com\service\department\exceptions" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.DepartmentApplication">
-    <configuration name="DepartmentApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Application.ApiGatewayApplication">
+    <configuration name="ApiGatewayApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.microservice.api_gateway.ApiGatewayApplication" />
+      <module name="api-gateway" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.microservice.api_gateway.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DepartmentApplication (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.service.department.DepartmentApplication" />
       <module name="department" />
       <extension name="coverage">
@@ -78,7 +109,24 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="DepartmentApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="$PROJECT_DIR$/../../../../../../Program Files/Java/jdk-21" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="com.service.department.DepartmentApplication" />
+      <module name="service-registry" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.service.department.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="EmployeeApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="$PROJECT_DIR$/../../../../../../Program Files/Java/jdk-21" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
       <option name="MAIN_CLASS_NAME" value="com.service.employee.EmployeeApplication" />
       <module name="employee" />
       <extension name="coverage">
@@ -92,6 +140,8 @@
       </method>
     </configuration>
     <configuration name="ServiceRegistryApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="21" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
       <option name="MAIN_CLASS_NAME" value="com.eureka.service_registry.ServiceRegistryApplication" />
       <module name="service-registry" />
       <extension name="coverage">
@@ -104,11 +154,22 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.DepartmentApplication" />
-        <item itemvalue="Application.ServiceRegistryApplication" />
+        <item itemvalue="Application.ApiGatewayApplication" />
         <item itemvalue="Application.EmployeeApplication" />
+        <item itemvalue="Application.ServiceRegistryApplication" />
+        <item itemvalue="Application.DepartmentApplication (1)" />
+        <item itemvalue="Application.DepartmentApplication" />
       </list>
     </recent_temporary>
   </component>

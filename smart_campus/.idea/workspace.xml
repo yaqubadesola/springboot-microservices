@@ -5,21 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7b5ac9cb-f7bb-495a-a62e-f6ae9d985e51" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/department/src/main/java/com/service/department/controller/MessageController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/employee/src/main/java/com/service/employee/controller/MessageController.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-gateway/.gitattributes" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-gateway/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-gateway/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/api-gateway/src/main/resources/application.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/department/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/department/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/department/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/department/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/department/target/classes/application.properties" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/employee/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/employee/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/employee/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/employee/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/employee/target/classes/application.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/service-registry/.gitattributes" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/service-registry/target/classes/application.properties" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/../springboot-microservices/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../springboot-microservices/.idea/vcs.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -86,8 +78,11 @@
       <recent name="C:\Users\user\Documents\work_folder\springboot-microservices\smart_campus\employee\src\main\java\com\service\employee" />
       <recent name="C:\Users\user\Documents\work_folder\springboot-microservices\smart_campus\department\src\main\java\com\service\department\exceptions" />
     </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.service.employee.controller" />
+    </key>
   </component>
-  <component name="RunManager" selected="Application.EmployeeApplication">
+  <component name="RunManager" selected="Application.DepartmentApplication">
     <configuration name="ApiGatewayApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.microservice.api_gateway.ApiGatewayApplication" />
       <module name="api-gateway" />
@@ -177,8 +172,8 @@
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.EmployeeApplication" />
         <item itemvalue="Application.DepartmentApplication" />
+        <item itemvalue="Application.EmployeeApplication" />
         <item itemvalue="Application.ConfigServerApplication" />
         <item itemvalue="Application.ApiGatewayApplication" />
         <item itemvalue="Application.ServiceRegistryApplication" />

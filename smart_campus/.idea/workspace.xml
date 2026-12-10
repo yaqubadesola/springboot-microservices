@@ -5,13 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7b5ac9cb-f7bb-495a-a62e-f6ae9d985e51" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/department/src/main/java/com/service/department/controller/MessageController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/employee/src/main/java/com/service/employee/controller/MessageController.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/department/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/department/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/department/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/department/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/employee/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/employee/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/employee/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/employee/src/main/resources/application.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../springboot-microservices/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../springboot-microservices/.idea/vcs.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />

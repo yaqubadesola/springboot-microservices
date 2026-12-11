@@ -16,6 +16,7 @@ public class EmployeeDto {
     private String firstName;
     private String lastName;
     private String departmentCode;
+    private String organizationCode;
     @NotBlank(message = "Email is required")
     @Email(message = "Valid email is required")
     private String email;

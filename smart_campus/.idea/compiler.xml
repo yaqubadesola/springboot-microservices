@@ -11,7 +11,7 @@
         <module name="config-server" />
         <module name="service-registry" />
       </profile>
-      <profile name="Annotation profile for employee" enabled="true">
+      <profile name="Annotation profile for organization" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
@@ -20,9 +20,9 @@
         </processorPath>
         <module name="employee" />
         <module name="department" />
+        <module name="organization" />
       </profile>
     </annotationProcessing>
-    <bytecodeTargetLevel target="21" />
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
@@ -30,6 +30,7 @@
       <module name="config-server" options="-parameters" />
       <module name="department" options="-parameters" />
       <module name="employee" options="-parameters" />
+      <module name="organization" options="-parameters" />
       <module name="service-registry" options="-parameters" />
     </option>
   </component>

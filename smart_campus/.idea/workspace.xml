@@ -5,30 +5,31 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8fa2d71c-6407-400a-86fc-98e20415350e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/organization/.gitattributes" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/organization/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/organization/mvnw" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/organization/mvnw.cmd" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/organization/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/organization/src/main/resources/application.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/organization/src/test/java/com/service/department/OrganizationApplicationTests.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-gateway/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-gateway/src/main/resources/application-docker.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config-server/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config-server/src/main/resources/application-docker.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/department/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/department/src/main/resources/application-docker.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/employee/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/employee/src/main/resources/application-docker.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/organization/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/organization/src/main/resources/application-docker.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/service-registry/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-gateway/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-gateway/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/api-gateway/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/api-gateway/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-gateway/target/classes/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/api-gateway/target/classes/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-gateway/target/test-classes/com/microservice/api_gateway/ApiGatewayApplicationTests.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/employee/src/main/java/com/service/employee/EmployeeApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/employee/src/main/java/com/service/employee/EmployeeApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/employee/src/main/java/com/service/employee/dto/APIResponseDto.java" beforeDir="false" afterPath="$PROJECT_DIR$/employee/src/main/java/com/service/employee/dto/APIResponseDto.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/employee/src/main/java/com/service/employee/dto/EmployeeDto.java" beforeDir="false" afterPath="$PROJECT_DIR$/employee/src/main/java/com/service/employee/dto/EmployeeDto.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/employee/src/main/java/com/service/employee/entity/Employee.java" beforeDir="false" afterPath="$PROJECT_DIR$/employee/src/main/java/com/service/employee/entity/Employee.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/employee/src/main/java/com/service/employee/mapper/EmployeeMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/employee/src/main/java/com/service/employee/mapper/EmployeeMapper.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/employee/src/main/java/com/service/employee/service/impl/EmployeeServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/employee/src/main/java/com/service/employee/service/impl/EmployeeServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../springboot-microservices/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../springboot-microservices/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../springboot-microservices/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../springboot-microservices/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../springboot-microservices/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../springboot-microservices/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-gateway/target/classes/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-gateway/target/classes/com/microservice/api_gateway/ApiGatewayApplication.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/department/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/department/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/department/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/department/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/employee/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/employee/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/employee/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/employee/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/organization/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/organization/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/organization/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/organization/src/main/resources/application.properties" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,10 +39,16 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 4
-}]]></component>
+  <component name="MavenRunner">
+    <option name="skipTests" value="true" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
   <component name="ProjectId" id="3NJHipeijNhZoAW5QCppD8o6NGf" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -54,12 +61,41 @@
     "Application.EmployeeApplication.executor": "Run",
     "Application.OrganizationApplication.executor": "Run",
     "Application.ServiceRegistryApplication.executor": "Run",
+    "Maven.api-gateway [package].executor": "Run",
+    "Maven.config-server [clean].executor": "Run",
+    "Maven.config-server [package].executor": "Run",
+    "Maven.department [clean].executor": "Run",
+    "Maven.department [package].executor": "Run",
+    "Maven.employee [package].executor": "Run",
+    "Maven.organization [package].executor": "Run",
+    "Maven.service-registry [clean].executor": "Run",
+    "Maven.service-registry [package].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "api-gateway",
-    "kotlin-language-version-configured": "true"
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/User/Documents/work_folder/springboot-microservices/smart_campus/employee/src/main/resources",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "MavenSettings"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\User\Documents\work_folder\springboot-microservices\smart_campus\employee\src\main\resources" />
+      <recent name="C:\Users\User\Documents\work_folder\springboot-microservices\smart_campus\department\src\main\resources" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\User\Documents\work_folder\springboot-microservices\smart_campus\config-server\src\main\resources" />
+      <recent name="C:\Users\User\Documents\work_folder\springboot-microservices\smart_campus\config-server\src\main" />
+      <recent name="C:\Users\User\Documents\work_folder\springboot-microservices\smart_campus\config-server\src" />
+      <recent name="C:\Users\User\Documents\work_folder\springboot-microservices\smart_campus\config-server" />
+    </key>
+  </component>
   <component name="RunManager" selected="Application.OrganizationApplication">
     <configuration name="ConfigServerApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.api.config_server.ConfigServerApplication" />
